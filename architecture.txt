@@ -1,0 +1,11 @@
+                Internet Users
+                       │
+                       ▼
+        Application Load Balancer (ALB)
+                 /               \
+                /                 \
+               ▼                   ▼
+        EC2 Server 1        EC2 Server 2
+         Nginx Server        Nginx Server
+
+         Health Check + High Availability

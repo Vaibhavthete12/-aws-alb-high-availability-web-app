@@ -1,0 +1,43 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#0f172a,#2563eb,#06b6d4);
+  color:white;
+}
+
+.container{
+  width:700px;
+  text-align:center;
+  padding:50px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.1);
+}
+
+h1{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.server{
+  font-size:38px;
+  color:#facc15;
+  margin-bottom:20px;
+}
+
+.status{
+  font-size:24px;
+  margin-bottom:20px;
+}
+
+.footer{
+  font-size:18px;
+}
